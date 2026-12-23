@@ -3,5 +3,7 @@ const cert2 = document.querySelector("#cert2");
 const cert3 = document.querySelector("#cert3");
 
 function pantallaCompleta(url){
-    let win = window.open(url, '_blank');
+    window.open(url, '_blank');
 }
+
+window.pantallaCompleta = pantallaCompleta;
